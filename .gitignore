@@ -1,0 +1,14 @@
+.project.yaml
+.claude/settings.local.json
+__pycache__/
+
+# Big or rebuildable. Registered in grove and kept by the USB backup.
+# training checkpoints (the best ones: candidates for Hugging Face)
+runs/
+# made by export_yolo_dataset.py from ~/datasets/egoObjects
+yolo_dataset/
+# raw predictions; eval.py writes them again
+metrics/preds_*.json
+# input videos and rendered results
+media/
+*.pt
